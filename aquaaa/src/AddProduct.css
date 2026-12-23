@@ -1,0 +1,45 @@
+.add-product {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 25px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 3px 15px #ddd;
+}
+
+.add-product h2 {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.add-product form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.add-product input,
+.add-product select,
+.add-product textarea,
+.add-product button {
+  padding: 13px;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.add-product input,
+.add-product select,
+.add-product textarea {
+  border: 1px solid #ddd;
+  background: #fff;
+}
+
+.add-product textarea {
+  min-height: 100px;
+}
+
+.add-product button {
+  background: #111;
+  color: #fff;
+  border: none;
+}

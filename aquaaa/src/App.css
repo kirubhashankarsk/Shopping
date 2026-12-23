@@ -1,0 +1,22 @@
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.footer {
+  margin-top: auto;
+  padding: 35px 15px;
+  background: #111;
+  color: #fff;
+  text-align: center;
+}
+
+.footer h3 {
+  letter-spacing: 3px;
+}
+
+.footer p {
+  color: #bbb;
+  font-size: 14px;
+}

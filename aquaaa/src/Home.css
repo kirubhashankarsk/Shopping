@@ -1,0 +1,141 @@
+.hero {
+  min-height: 380px;
+  display: flex;
+  align-items: center;
+  padding: 40px 8%;
+  color: #fff;
+  background:
+    linear-gradient(90deg, #000b, #0002),
+    url("https://unsplash.com")
+    center/cover;
+}
+
+.hero h1 {
+  font-size: clamp(30px, 5vw, 55px);
+  letter-spacing: 3px;
+}
+
+.hero p {
+  font-size: 17px;
+}
+
+.hero button {
+  background: #fff;
+  color: #000;
+  padding: 14px 30px;
+  border: none;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+.home-section {
+  padding: 35px 5%;
+}
+
+.home-section h2 {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.categories {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.categories button {
+  border: 1px solid #ddd;
+  padding: 12px 22px;
+  border-radius: 30px;
+  background: #fff;
+}
+
+.categories button:hover {
+  background: #111;
+  color: #fff;
+}
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.section-heading button {
+  background: none;
+  border: none;
+  text-decoration: underline;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.product-card {
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px #ddd;
+}
+
+.product-card img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+}
+
+.product-info {
+  padding: 15px;
+}
+
+.product-info h3 {
+  font-size: 15px;
+  min-height: 40px;
+}
+
+.price {
+  font-size: 19px;
+  font-weight: bold;
+  margin: 8px 0;
+}
+
+.price del {
+  font-size: 13px;
+  color: #999;
+  font-weight: normal;
+}
+
+.product-info button {
+  background: #111;
+  color: #fff;
+  border: none;
+  padding: 12px;
+  width: 100%;
+  border-radius: 5px;
+}
+
+@media (max-width: 900px) {
+  .product-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .product-card img {
+    height: 170px;
+  }
+}
